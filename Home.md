@@ -1,10 +1,3 @@
-Welcome to the GoodGames_GroupProject wiki!
-
-GoodGames Features List
-
-Games - name, description|summary, metascore.
-
-Gameshelf - games that you want to play, are currently playing. Favorites similar to steam client.
 
 # GoodGames Feature list
 
@@ -19,3 +12,4 @@ GoodGames, a Goodreads clone, is a website where users can view games that are c
 * Logged out users are directed to a page displaying several recent fauxtweets.
 
 ### 2. Hosting on Heroku
+
