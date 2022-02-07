@@ -18,8 +18,19 @@ GoodGames, a Goodreads clone, is a website where users can view games that are c
 * All users can read a description of selected game.
 
 ### 4. Gameshelf™ 
-* 
+* Logged in users can create a custom Gameshelf™ to group games.
 
 ### 5. Game Reviews
 
 ### 6. Played Status
+* Logged in users will be able to see games in which they have played, want to play, and are currently playing. 
+
+### 7. Production README
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
