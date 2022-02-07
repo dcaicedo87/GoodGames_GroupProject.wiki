@@ -18,3 +18,8 @@ GoodGames, a Goodreads clone, is a website where users can view games that are c
 * All users can read a description of selected game.
 
 ### 4. Gameshelf™ 
+* 
+
+### 5. Game Reviews
+
+### 6. Played Status
