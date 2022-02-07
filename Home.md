@@ -17,3 +17,5 @@ GoodGames, a Goodreads clone, is a website where users can view games that are c
 * Users can't use certain features without logging in (like fauxtweeting and fauxliking posts).
 * Logged in users are directed to their profile page which displays their fauxtweets.
 * Logged out users are directed to a page displaying several recent fauxtweets.
+
+### 2. Hosting on Heroku
