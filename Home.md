@@ -19,8 +19,12 @@ GoodGames, a Goodreads clone, is a website where users can view games that are c
 
 ### 4. Gameshelf™ 
 * Logged in users can create a custom Gameshelf™ to group games.
+* Logged in users can create a wish-list of games they want to play. 
 
 ### 5. Game Reviews
+* Logged in users can read and write reviews for games. 
+* Logged in users get catered reviews from games that they do not own. 
+* Logged in users can edit/delete reviews they have posted. 
 
 ### 6. Played Status
 * Logged in users will be able to see games in which they have played, want to play, and are currently playing. 
@@ -34,3 +38,6 @@ GoodGames, a Goodreads clone, is a website where users can view games that are c
 * Discussion of two features that show off the team's technical abilities
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
+
+### 8. Bonus Features
+* Logged in user's catered reviews are curated based on game history. 
