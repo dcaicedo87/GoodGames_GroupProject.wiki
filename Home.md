@@ -13,3 +13,8 @@ GoodGames, a Goodreads clone, is a website where users can view games that are c
 
 ### 2. Hosting on Heroku
 
+### 3. Games
+* All users can view a sample of popular games. 
+* All users can read a description of selected game.
+
+### 4. Gameshelf™ 
