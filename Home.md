@@ -20,6 +20,7 @@ GoodGames, a Goodreads clone, is a website where users can view games that are c
 ### 4. Gameshelf™ 
 * Logged in users can create a custom Gameshelf™ to group games.
 * Logged in users can create a wish-list of games they want to play. 
+* Logged in users can display what games they are currently playing.
 
 ### 5. Game Reviews
 * Logged in users can read and write reviews for games. 
