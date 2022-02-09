@@ -1,7 +1,8 @@
 # MVP Features:
 ## Required
 
-* Games - 
-* GameShelf - 
-* Played Status - 
-* Reviews - 
+* Games - A collection of games that are displayed for users to view.
+* GameShelf - An individualized hub to group games into user specified categories.
+* Played Status - Displays whether the user has played the game or not. 
+* Reviews - logged in users can add, edit or delete comments from games.
+  1. Bonus: users that have played the game can comment on it.
