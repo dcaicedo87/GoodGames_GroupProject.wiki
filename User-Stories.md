@@ -60,6 +60,28 @@
 * Access a collection to edit from the left bar.
 * Once collection is being displayed you can click an edit button that will display delete buttons next to each name.
 
+# Reviews
+## Read 
+* As a logged in user, I want to be able to navigate to games and view their reviews so I can keep up with current trends in gaming.
+### Acceptance Criteria
+* Splash page will display a collection of games ready to be selected, each with their own reviews section.
+## Create
+* As a logged in user, I want to be able to post reviews on games to give feedback on what I think of the current title.
+### Acceptance Criteria
+* As a user I can click on any game in the Good Games collection and view reviews for that title.
+* As a logged in user I can access and create my own reviews through the add review button next to reviews on the games page.
+* When add review button gets selected a modal containing a form will pop up displaying the section for adding my own review.
+* As a logged in user I can save my review by selecting the save button at the bottom of the review form.
+* Submitting the form will seamlessly add my review to the review section once I hit save.
+## Update / Delete
+* As a logged in user I want to be able to edit and update my Reviews to keep my public opinions current  and up to date.
+### Acceptance Criteria
+* As a logged in user, I can access and edit my reviews.
+* Once collection is being displayed you can click an edit button that will display delete buttons next to each name.
+* Once my review is being displayed you can click the edit icon (pencil) in the top right of the review box.
+* Once my review is being edited the edit button will transform into a save button and a delete button to the right of the save button.
+
+
 ![WF_GGames_GamesPage](https://user-images.githubusercontent.com/32913497/153638494-b4bbdd6b-c2c8-412d-a3c4-31c6a87f037c.png)
 ![WF_GGames_MainPageNoLogin](https://user-images.githubusercontent.com/32913497/153645556-6f7bc8e2-7da0-46a0-a4ff-d29cce979465.png)
 
