@@ -45,7 +45,7 @@
 * As a logged in user, I can access and view my game shelf through the GameShelf nav button.
 * I can view my older collections by accessing a link on the left side of the screen.
 
-##Create
+## Create
 * As a logged in user I want to be able to create a collection of video games to meet my current mood.
 ###Acceptance Criteria
 * As a logged in user, I can access and create my game shelf collection through the GameShelf nav button.
