@@ -6,44 +6,48 @@
 * There should be a nav link to the /games page.
 * Games should be displayed separately to links that access their description and review data.
 ## Create
-	* As a logged in user, I can submit games to be added to the website by an administrator so I can complete the sites collection of good games.
+* As a logged in user, I can submit games to be added to the website by an administrator so I can complete the sites collection of good games.
 ### Acceptance Criteria:
-	* There will be a submissions button on the nav bar taking logged in users to a submissions page with a submit games button that lets you submit games to the database.
-	* The submit form will have options for the Name and the users Review of the game.
-	* The submit form should indicate what information is necessary
-	* Upon successful submission the user will be redirected to the /submissions page
-	* Upon invalid submission the users page will re-render with error messages
-	* If you give no name then the form submission is invalid.
+* There will be a submissions button on the nav bar taking logged in users to a submissions page with a submit games button that lets you submit games to the database.
+* The submit form will have options for the Name and the users Review of the game.
+* The submit form should indicate what information is necessary
+* Upon successful submission the user will be redirected to the /submissions page
+* Upon invalid submission the users page will re-render with error messages
+* If you give no name then the form submission is invalid.
 ## Update 
 	* As a logged in user, I can update any of my game submission forms on the website
 ### Acceptance Criteria:
-	* There will be an update game button on your submission page allowing logged in users to update game submissions that are in the sites database.
-	* The edit form will have options for the Name and the user Review of the game.
-	* The edit form should indicate what information is necessary
-	* Upon successful submission of the users edit they will be redirected to the /submissions page
-	* Upon invalid submission the user page will re-render with error messages
-	* If you give no name then the edit submission is invalid.
+* There will be an update game button on your submission page allowing logged in users to update game submissions that are in the sites database.
+* The edit form will have options for the Name and the user Review of the game.
+* The edit form should indicate what information is necessary
+* Upon successful submission of the users edit they will be redirected to the /submissions page
+* Upon invalid submission the user page will re-render with error messages
+* If you give no name then the edit submission is invalid.
 
 ## Delete
 * As a logged in user, I can delete any of my game submission forms on the website
 ### Acceptance Criteria:
-	* There will be a submission button on the top where the user can view all their submissions.
-	* The submissions page has a delete button on any created submission.
-	* Upon successful deletion the game will no longer be in the submissions page.
+* There will be a submission button on the top where the user can view all their submissions.
+* The submissions page has a delete button on any created submission.
+* Upon successful deletion the game will no longer be in the submissions page.
 
 # GameShelf
 
 ## Read
 * As a logged in user I want to be able to view a custom collection of my games, to see currently what I am playing and what I want to play.
 ### Acceptance Criteria
-	* As a logged in user, I can access and view my game shelf through the nav button named GameShelf.
-	* I can view my older collections by accessing a link on the left side of the screen.
+* As a logged in user, I can access and view my game shelf through the nav button named GameShelf.
+* I can view my older collections by accessing a link on the left side of the screen.
 ##Create
-	* As a logged in user I want to be able to create a collection of video games to meet my current mood.
+* As a logged in user I want to be able to create a collection of video games to meet my current mood.
 ###Acceptance Criteria
-	* As a logged in user, I can access and create my game shelf collection through the nav button named GameShelf.
-	* I can view and press the create collection button the top nav bar of the collections page.
+* As a logged in user, I can access and create my game shelf collection through the nav button named GameShelf.
+* I can view and press the create collection button the top nav bar of the collections page.
+
 ## Update
+
 ### Acceptance Criteria
+
 ## Delete
+
 ### Acceptance Criteria
