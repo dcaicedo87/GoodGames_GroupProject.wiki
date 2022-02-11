@@ -5,6 +5,7 @@
 ### Acceptance Criteria:
 * There should be a nav link to the /games page.
 * Games should be displayed separately and link to pages that display their description and review data.
+
 ## Create
 * As a logged in user, I can submit games to be added to the website by an administrator so I can complete the sites collection of good games.
 ### Acceptance Criteria:
@@ -17,6 +18,7 @@
 * The user will see their submission update on the submissions page. 
 * Upon invalid submission the submission form will re-render with error messages
 * An invalid submission is defined as a missing game name value. 
+
 ## Update 
 * As a logged in user, I can update any of my game submission forms via the /submissions page. 
 ### Acceptance Criteria:
@@ -26,6 +28,7 @@
 * Upon successful submission of the users edit they will be redirected to the /submissions page.
 * Upon invalid submission the user page will re-render with error messages.
 * An invalid submission is defined as a missing game name value. 
+
 ## Delete
 * As a logged in user, I can delete any of my game submission forms via the /submissions page.
 ### Acceptance Criteria:
@@ -41,11 +44,13 @@
 ### Acceptance Criteria
 * As a logged in user, I can access and view my game shelf through the GameShelf nav button.
 * I can view my older collections by accessing a link on the left side of the screen.
+
 ##Create
 * As a logged in user I want to be able to create a collection of video games to meet my current mood.
 ###Acceptance Criteria
 * As a logged in user, I can access and create my game shelf collection through the GameShelf nav button.
 * I can view and press the create collection button the top nav bar of the collections page.
+
 ## Update / Delete
 * As a logged in user I want to be able to edit and update my GameShelves to keep an accurate collection of the games I own and am interested in.
 ### Acceptance Criteria
