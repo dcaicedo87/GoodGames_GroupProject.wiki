@@ -26,13 +26,13 @@
 * Upon successful submission of the users edit they will be redirected to the /submissions page.
 * Upon invalid submission the user page will re-render with error messages.
 * An invalid submission is defined as a missing game name value. 
-
 ## Delete
 * As a logged in user, I can delete any of my game submission forms via the /submissions page.
 ### Acceptance Criteria:
 * There will be a submission button on the top where the user can view all their submissions.
 * The submissions page has a delete button on any created submission.
 * Upon successful deletion the game will no longer be in the submissions page.
+
 
 # GameShelf
 
@@ -46,11 +46,10 @@
 ###Acceptance Criteria
 * As a logged in user, I can access and create my game shelf collection through the GameShelf nav button.
 * I can view and press the create collection button the top nav bar of the collections page.
-
-## Update
-
+## Update / Delete
+* As a logged in user I want to be able to edit and update my GameShelves to keep an accurate collection of the games I own and am interested in.
 ### Acceptance Criteria
+* As a logged in user, I can access and edit my GameShelf collection.
+* Access a collection to edit from the left bar.
+* Once collection is being displayed you can click an edit button that will display delete buttons next to each name.
 
-## Delete
-
-### Acceptance Criteria
