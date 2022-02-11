@@ -9,7 +9,7 @@
 * There should be a nav link to the /games page.
 * Games should be displayed separately and link to pages that display their description and review data.
 
-## Create
+## Create (BONUS)
 * As a logged in user, I can submit games to be added to the website by an administrator so I can complete the sites collection of good games.
 ### Acceptance Criteria:
 * There will be a submissions button on the nav bar taking logged in users to a /submissions page.
@@ -22,7 +22,7 @@
 * Upon invalid submission the submission form will re-render with error messages
 * An invalid submission is defined as a missing game name value. 
 
-## Update 
+## Update (BONUS)
 * As a logged in user, I can update any of my game submission forms via the /submissions page. 
 ### Acceptance Criteria:
 * There will be an update submission button on your submissions page allowing logged in users to update previous game submissions.
@@ -32,7 +32,7 @@
 * Upon invalid submission the user page will re-render with error messages.
 * An invalid submission is defined as a missing game name value. 
 
-## Delete
+## Delete (BONUS)
 * As a logged in user, I can delete any of my game submission forms via the /submissions page.
 ### Acceptance Criteria:
 * There will be a submission button on the top where the user can view all their submissions.
