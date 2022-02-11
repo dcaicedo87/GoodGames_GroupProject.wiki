@@ -50,7 +50,7 @@
 ## Create
 * As a logged in user I want to be able to create a collection of video games to meet my current mood.
 ### Acceptance Criteria
-* As a logged in user, I can access and create my game shelf collection through the GameShelf nav button.
+* As a logged in user, I can create my game shelf collection through the GameShelf nav bars Plus Button located next to 
 * I can view and press the create collection button the top nav bar of the collections page.
 
 ## Update / Delete
