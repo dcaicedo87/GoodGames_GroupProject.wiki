@@ -59,3 +59,6 @@
 * Access a collection to edit from the left bar.
 * Once collection is being displayed you can click an edit button that will display delete buttons next to each name.
 
+![WF_GGames_GamesPage](https://user-images.githubusercontent.com/32913497/153638494-b4bbdd6b-c2c8-412d-a3c4-31c6a87f037c.png)
+
+
