@@ -53,6 +53,7 @@
 
 ## Update / Delete
 * As a logged in user I want to be able to edit and update my GameShelves to keep an accurate collection of the games I own and am interested in.
+
 ### Acceptance Criteria
 * As a logged in user, I can access and edit my GameShelf collection.
 * Access a collection to edit from the left bar.
