@@ -87,4 +87,7 @@
 # Log In
 * As a registered user I want to be able to log into the website using my credentials. 
 ### Acceptance Criteria
+* I can enter my username and password into a log in form. 
+* Upon entering correct credentials I am redirected to the "/" page displaying the pages game collection. 
+* Upon entering incorrect credentials the form is pre filled with my prior information and am displayed error messages detailing the incorrect information entered. 
 # Log Out
