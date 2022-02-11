@@ -44,7 +44,7 @@
 ## Read
 * As a logged in user I want to be able to view a custom collection of my games, to see currently what I am playing and what I want to play.
 ### Acceptance Criteria
-* As a logged in user, I can access and view my game shelf through the GameShelf nav button.
+* As a logged in user, I can access and view my game shelf through the GameShelf nav button on the left.
 * I can view my older collections by accessing a link on the left side of the screen.
 
 ## Create
