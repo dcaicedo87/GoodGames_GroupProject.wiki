@@ -18,14 +18,14 @@
 * Upon invalid submission the submission form will re-render with error messages
 * An invalid submission is defined as a missing game name value. 
 ## Update 
-* As a logged in user, I can update any of my game submission forms on the website
+* As a logged in user, I can update any of my game submission forms via the /submissions page. 
 ### Acceptance Criteria:
-* There will be an update game button on your submission page allowing logged in users to update game submissions that are in the sites database.
-* The edit form will have options for the Name and the user Review of the game.
-* The edit form should indicate what information is necessary
-* Upon successful submission of the users edit they will be redirected to the /submissions page
-* Upon invalid submission the user page will re-render with error messages
-* If you give no name then the edit submission is invalid.
+* There will be an update submission button on your submissions page allowing logged in users to update previous game submissions.
+* The edit form will have options for the Name and an option user Review of the game.
+* The edit form should indicate what information is necessary.
+* Upon successful submission of the users edit they will be redirected to the /submissions page.
+* Upon invalid submission the user page will re-render with error messages.
+* An invalid submission is defined as a missing game name value. 
 
 ## Delete
 * As a logged in user, I can delete any of my game submission forms on the website
