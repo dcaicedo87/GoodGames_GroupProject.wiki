@@ -28,7 +28,7 @@
 * An invalid submission is defined as a missing game name value. 
 
 ## Delete
-* As a logged in user, I can delete any of my game submission forms on the website
+* As a logged in user, I can delete any of my game submission forms via the /submissions page.
 ### Acceptance Criteria:
 * There will be a submission button on the top where the user can view all their submissions.
 * The submissions page has a delete button on any created submission.
@@ -39,12 +39,12 @@
 ## Read
 * As a logged in user I want to be able to view a custom collection of my games, to see currently what I am playing and what I want to play.
 ### Acceptance Criteria
-* As a logged in user, I can access and view my game shelf through the nav button named GameShelf.
+* As a logged in user, I can access and view my game shelf through the GameShelf nav button.
 * I can view my older collections by accessing a link on the left side of the screen.
 ##Create
 * As a logged in user I want to be able to create a collection of video games to meet my current mood.
 ###Acceptance Criteria
-* As a logged in user, I can access and create my game shelf collection through the nav button named GameShelf.
+* As a logged in user, I can access and create my game shelf collection through the GameShelf nav button.
 * I can view and press the create collection button the top nav bar of the collections page.
 
 ## Update
