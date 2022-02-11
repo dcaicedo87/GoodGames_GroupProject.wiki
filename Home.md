@@ -7,3 +7,4 @@ GoodGames is a clone of GoodReads where users can view a wide variety of games, 
 
 [User Stories](https://github.com/dcaicedo87/GoodGames_GroupProject/wiki/User-Stories)
 
+[Database Schema](https://github.com/dcaicedo87/GoodGames_GroupProject/wiki/Database-Schema)
