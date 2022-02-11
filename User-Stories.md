@@ -61,5 +61,6 @@
 * Once collection is being displayed you can click an edit button that will display delete buttons next to each name.
 
 ![WF_GGames_GamesPage](https://user-images.githubusercontent.com/32913497/153638494-b4bbdd6b-c2c8-412d-a3c4-31c6a87f037c.png)
-![WF_GGames_GamesPage](https://user-images.githubusercontent.com/32913497/153645453-0ec4a656-3b6d-43ea-8052-0123a66135f9.png)
+![WF_GGames_MainPageNoLogin](https://user-images.githubusercontent.com/32913497/153645556-6f7bc8e2-7da0-46a0-a4ff-d29cce979465.png)
+
 
