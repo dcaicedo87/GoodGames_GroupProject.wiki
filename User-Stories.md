@@ -37,7 +37,7 @@
 * The submissions page has a delete button on any created submission.
 * Upon successful deletion the game will no longer be in the submissions page.
 
-![WF_GGames_GamesPage](https://user-images.githubusercontent.com/32913497/153638494-b4bbdd6b-c2c8-412d-a3c4-31c6a87f037c.png)
+![WF_GGames_MainPageNoLogin](https://user-images.githubusercontent.com/32913497/153645556-6f7bc8e2-7da0-46a0-a4ff-d29cce979465.png)
 
 # GameShelf
 
@@ -84,6 +84,6 @@
 
 
 
-![WF_GGames_MainPageNoLogin](https://user-images.githubusercontent.com/32913497/153645556-6f7bc8e2-7da0-46a0-a4ff-d29cce979465.png)
 
+![WF_GGames_GamesPage](https://user-images.githubusercontent.com/32913497/153638494-b4bbdd6b-c2c8-412d-a3c4-31c6a87f037c.png)
 
