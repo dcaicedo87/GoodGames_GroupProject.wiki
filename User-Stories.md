@@ -1,4 +1,6 @@
 
+
+
 # Games 
  
 ## Read
@@ -60,6 +62,8 @@
 * As a logged in user, I can access and edit my GameShelf collection.
 * Access a collection to edit from the left bar.
 * Once collection is being displayed you can click an edit button that will display delete buttons next to each name.
+
+![WF_GGames_MainPageLogin](https://user-images.githubusercontent.com/32913497/153654576-8d95eac6-739c-4f22-8e5c-fa2f1917c4e9.png)
 
 # Reviews
 ## Read 
