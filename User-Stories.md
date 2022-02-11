@@ -1,4 +1,4 @@
-# Games (On the home page)
+# Games 
  
  ## Read
 * As a user, I can navigate to a page that displays all the currently available games on the website so I can keep up with recent trends.
