@@ -9,6 +9,7 @@
 * As a logged in user, I can submit games to be added to the website by an administrator so I can complete the sites collection of good games.
 ### Acceptance Criteria:
 * There will be a submissions button on the nav bar taking logged in users to a submissions page with a submit games button that lets you submit games to the database.
+* If the user is not logged in, they will be redirected to the login/sign-up page.
 * The submit form will have options for the Name and the users Review of the game.
 * The submit form should indicate what information is necessary
 * Upon successful submission the user will be redirected to the /submissions page
