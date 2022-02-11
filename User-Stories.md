@@ -4,7 +4,7 @@
 * As a user, I can navigate to a page that displays all the currently available games on the website so I can keep up with recent trends.
 ### Acceptance Criteria:
 * There should be a nav link to the /games page.
-* Games should be displayed separately to links that access their description and review data.
+* Games should be displayed separately and link to pages that display their description and review data.
 ## Create
 * As a logged in user, I can submit games to be added to the website by an administrator so I can complete the sites collection of good games.
 ### Acceptance Criteria:
