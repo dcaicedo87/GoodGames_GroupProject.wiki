@@ -1,6 +1,6 @@
 # Games 
  
- ## Read
+  Read
 * As a user, I can navigate to a page that displays all the currently available games on the website so I can keep up with recent trends.
 ### Acceptance Criteria:
 * There should be a nav link to the /games page.
