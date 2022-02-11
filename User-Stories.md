@@ -85,5 +85,6 @@
 ![WF_GGames_GamesPage](https://user-images.githubusercontent.com/32913497/153638494-b4bbdd6b-c2c8-412d-a3c4-31c6a87f037c.png)
 
 # Log In
-
+* As a registered user I want to be able to log into the website using my credentials. 
+### Acceptance Criteria
 # Log Out
