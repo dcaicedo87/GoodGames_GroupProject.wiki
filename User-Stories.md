@@ -83,11 +83,18 @@
 * Once my review is being edited the edit button will transform into a save button and a delete button to the right of the save button.
 
 ![WF_GGames_GamesPage](https://user-images.githubusercontent.com/32913497/153638494-b4bbdd6b-c2c8-412d-a3c4-31c6a87f037c.png)
+# Sign-up
+* As an unregistered and unauthorized user I want to be able to create an account through a sign-up form. 
+### Acceptance Criteria
+*
 
 # Log In
-* As a registered user I want to be able to log into the website using my credentials. 
+* As a registered and unauthorized user I want to be able to log into the website using my credentials. 
 ### Acceptance Criteria
 * I can enter my username and password into a log in form. 
 * Upon entering correct credentials I am redirected to the "/" page displaying the pages game collection. 
 * Upon entering incorrect credentials the form is pre filled with my prior information and am displayed error messages detailing the incorrect information entered. 
+
 # Log Out
+*
+### Acceptance Criteria
