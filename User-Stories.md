@@ -98,5 +98,6 @@
 * Upon entering incorrect credentials the form is pre filled with my prior information and am displayed error messages detailing the incorrect information entered. 
 
 # Log Out
-*
+* As a logged in user I want to be able to logout through a button featured on the nav bar. 
 ### Acceptance Criteria
+* While logged in a log-out button appears on the nav bar regardless of what page I am on.
