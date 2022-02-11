@@ -15,7 +15,7 @@
 * Upon invalid submission the users page will re-render with error messages
 * If you give no name then the form submission is invalid.
 ## Update 
-	* As a logged in user, I can update any of my game submission forms on the website
+* As a logged in user, I can update any of my game submission forms on the website
 ### Acceptance Criteria:
 * There will be an update game button on your submission page allowing logged in users to update game submissions that are in the sites database.
 * The edit form will have options for the Name and the user Review of the game.
