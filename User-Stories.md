@@ -82,8 +82,8 @@
 * Once my review is being displayed you can click the edit icon (pencil) in the top right of the review box.
 * Once my review is being edited the edit button will transform into a save button and a delete button to the right of the save button.
 
-
-
-
 ![WF_GGames_GamesPage](https://user-images.githubusercontent.com/32913497/153638494-b4bbdd6b-c2c8-412d-a3c4-31c6a87f037c.png)
 
+# Log In
+
+# Log Out
