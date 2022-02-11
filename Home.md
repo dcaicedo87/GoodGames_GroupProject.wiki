@@ -4,3 +4,4 @@
 GoodGames is a clone of GoodReads where users can view a wide variety of games, explore their descriptions and even submit games to be added to the site. Create an account to be able to organize games into user specific GameShelves, leave reviews on games and request new games to be populated into our database. 
 ## Planning Documentation
 [MVP Feature List](https://github.com/dcaicedo87/GoodGames_GroupProject/wiki/MVP-Feature-List)
+[User Stories](https://github.com/dcaicedo87/GoodGames_GroupProject/wiki/User-Stories)
