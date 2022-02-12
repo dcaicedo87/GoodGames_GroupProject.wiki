@@ -12,3 +12,4 @@ GoodGames is a clone of GoodReads where users can view a wide variety of games, 
 [API Routes](https://github.com/dcaicedo87/GoodGames_GroupProject/wiki/API-Routes)
 
 [Frontend Routes](https://github.com/dcaicedo87/GoodGames_GroupProject/wiki/Frontend-Routes)
+
