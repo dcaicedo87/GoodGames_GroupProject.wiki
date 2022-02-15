@@ -91,14 +91,14 @@
 * As an unregistered and unauthorized user I want to be able to create an account through a sign-up form. 
 ### Acceptance Criteria
 * I would like to be able to enter a username, password, confirmed password and email. 
-* Upon entering valid information and pressing submit my account is created and I am redirected to "/" displaying the pages game collection. 
+* Upon entering valid information and pressing submit my account is created and I am redirected to "/games" displaying the pages game collection. 
 * Upon entering invalid information and pressing submit my form is prefilled with my prior information and I am shown error messages detailing what fields are invalid.
 
 # Log In
 * As a registered and unauthorized user I want to be able to log into the website using my credentials. 
 ### Acceptance Criteria
 * I can enter my username and password into a log in form. 
-* Upon entering correct credentials I am redirected to the "/" page displaying the pages game collection. 
+* Upon entering correct credentials I am redirected to the "/games" page displaying the pages game collection. 
 * Upon entering incorrect credentials the form is pre filled with my prior information and am displayed error messages detailing the incorrect information entered. 
 
 # Log Out
