@@ -74,17 +74,15 @@
 * As a logged in user, I want to be able to post reviews on games to give feedback on what I think of the current title.
 ### Acceptance Criteria
 * As a user I can click on any game in the Good Games collection and view reviews for that title.
-* As a logged in user I can access and create my own reviews through the add review button next to reviews on the games page.
-* When add review button gets selected a modal containing a form will pop up displaying the section for adding my own review.
-* As a logged in user I can save my review by selecting the save button at the bottom of the review form.
-* Submitting the form will seamlessly add my review to the review section once I hit save.
+* As a user, I can click on a game and add a review at the text area located at the bottom and submit with a "Submit Review" button.
+* When add review button gets selected, the review gets added to the reviews container.
+* Submitting the review will seamlessly add my review to the review section once I hit save.
 ## Update / Delete
 * As a logged in user I want to be able to edit and update my Reviews to keep my public opinions current  and up to date.
 ### Acceptance Criteria
 * As a logged in user, I can access and edit my reviews.
 * Once collection is being displayed you can click an edit button that will display delete buttons next to each name.
-* Once my review is being displayed you can click the edit icon (pencil) in the top right of the review box.
-* Once my review is being edited the edit button will transform into a save button and a delete button to the right of the save button.
+* Once my review is being displayed you can click the edit button next to the saved review.
 
 ![WF_GGames_GamesPage](https://user-images.githubusercontent.com/32913497/153638494-b4bbdd6b-c2c8-412d-a3c4-31c6a87f037c.png)
 # Sign-up
