@@ -61,7 +61,7 @@
 ### Acceptance Criteria
 * As a logged in user, I can access and edit my GameShelf collection.
 * Access a collection to edit from the left bar.
-* Once collection is being displayed you can click the minus button that will appear once hovered.
+* Once collection is being displayed you can click the minus button that will appear once hovered to remove game from collection.
 
 ![WF_GGames_MainPageLogin](https://user-images.githubusercontent.com/32913497/153654576-8d95eac6-739c-4f22-8e5c-fa2f1917c4e9.png)
 
@@ -69,7 +69,7 @@
 ## Read 
 * As a logged in user, I want to be able to navigate to games and view their reviews so I can keep up with current trends in gaming.
 ### Acceptance Criteria
-* Splash page will display a collection of games ready to be selected, each with their own reviews section.
+* A games page will display a collection of games ready to be selected, each with their own reviews section.
 ## Create
 * As a logged in user, I want to be able to post reviews on games to give feedback on what I think of the current title.
 ### Acceptance Criteria
@@ -78,10 +78,10 @@
 * When add review button gets selected, the review gets added to the reviews container.
 * Submitting the review will seamlessly add my review to the review section once I hit save.
 ## Update / Delete
-* As a logged in user I want to be able to edit and update my Reviews to keep my public opinions current  and up to date.
+* As a logged in user I want to be able to edit and update my Reviews to keep my public opinions current and up to date.
 ### Acceptance Criteria
 * As a logged in user, I can access and edit my reviews.
-* Once collection is being displayed you can click an edit button that will display delete buttons next to each name.
+* Once collection is being displayed you can click the delete buttons to remove own review.
 * Once my review is being displayed you can click the edit button next to the saved review.
 
 ![WF_GGames_GamesPage](https://user-images.githubusercontent.com/32913497/153638494-b4bbdd6b-c2c8-412d-a3c4-31c6a87f037c.png)
