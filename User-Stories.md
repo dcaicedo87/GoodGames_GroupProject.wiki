@@ -52,8 +52,8 @@
 ## Create
 * As a logged in user I want to be able to create a collection of video games to meet my current mood.
 ### Acceptance Criteria
-* As a logged in user, I can create my game shelf collection through the GameShelf nav bars Plus Button located next to 
-* I can view and press the create collection button the top nav bar of the collections page.
+* As a logged in user, I can create my game shelf collection through the GameShelf nav bars Plus Button located on the left.
+* I can view and select which category of GameShelf I want to add through the plus button located alongside the dropdown.
 
 ## Update / Delete
 * As a logged in user I want to be able to edit and update my GameShelves to keep an accurate collection of the games I own and am interested in.
@@ -61,7 +61,7 @@
 ### Acceptance Criteria
 * As a logged in user, I can access and edit my GameShelf collection.
 * Access a collection to edit from the left bar.
-* Once collection is being displayed you can click an edit button that will display delete buttons next to each name.
+* Once collection is being displayed you can click the minus button that will appear once hovered.
 
 ![WF_GGames_MainPageLogin](https://user-images.githubusercontent.com/32913497/153654576-8d95eac6-739c-4f22-8e5c-fa2f1917c4e9.png)
 
